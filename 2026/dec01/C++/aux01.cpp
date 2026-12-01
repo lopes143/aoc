@@ -1,14 +1,14 @@
 #include "dec01.hpp"
 
-bool parse_input(vector<int32_t> &orders) {
+bool parse_input(map<int32_t, int32_t> &count) {
     ifstream file("../input.txt");
     if (!file) return false;
 
-    uint32_t tmp;
+    int32_t tmp;
 
-    while (file >> tmp) {
-        orders.push_back(tmp);
-    }
+    while (file >> tmp)
+        count[tmp]++;
+
     file.close();
     return true;
 }

@@ -10,6 +10,6 @@
 
 using namespace std;
 
-bool parse_input(vector<int32_t> &orders);
+bool parse_input(map<int32_t, int32_t> &count);
 
 #endif

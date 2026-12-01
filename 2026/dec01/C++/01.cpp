@@ -1,13 +1,8 @@
 #include "dec01.hpp"
 
 int main() {
-    vector<int32_t> input;
-    if (!parse_input(input)) return EXIT_FAILURE;
-
     map<int32_t, int32_t> count;
-    for (int32_t num : input) {
-        count[num]++;
-    }
+    if (!parse_input(count)) return EXIT_FAILURE;
 
     vector<pair<int32_t, int32_t>> sort_values;
     for (auto num : count) {
